@@ -1,0 +1,5 @@
+*.pcap
+*.pcapng
+*.cap
+*.gz
+.DS_Store
